@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.two{
+    padding: 5px;
+    background-color: aquamarine;
+    h1{
+        font-size: 40px;
+        text-align:center;
+         }
+        .pp{
+            font-size: 25px;
+            color: black;
+            text-align: right;
+       
+    }
+    .three{
+        display: flex;
+        justify-content: left;
+        object-fit: cover;
+    }
+}
+.main {
+    h2 {
+        font-size: 40px;
+        color: red;
+    }
+
+    p {
+        font-size: 20px;
+        color: black;
+    }
+
+    padding: 40px;
+    background-color: rgb(189, 224, 213);
+}
+
+.hero {
+    padding: 25px;
+    font-size: 20px;
+    text-align: center;
+    background-color: rgb(17, 140, 123);
+    color: white;
+}
+
+.portfolio {
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    header {
+        margin-bottom: 20px;
+        font-size: 30px;
+        color: red;
+        text-align: center;
+
+    }
+
+    p {
+        margin-bottom: 10px;
+        font-size: 15px;
+        color: black;
+        text-align: center;
+    }
+}
+
+.port-img {
+
+
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+
+    img {
+        width: 300px;
+        height: 320px;
+        object-fit: cover;
+    }
+
+
+}
